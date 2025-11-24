@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenDictionary", "OpenDictionary.csproj", "{067018F7-2FB5-4990-9189-71A6CD3A795E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{067018F7-2FB5-4990-9189-71A6CD3A795E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{067018F7-2FB5-4990-9189-71A6CD3A795E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{067018F7-2FB5-4990-9189-71A6CD3A795E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{067018F7-2FB5-4990-9189-71A6CD3A795E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF385157-9D1C-4228-9301-09E83A3307CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF385157-9D1C-4228-9301-09E83A3307CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF385157-9D1C-4228-9301-09E83A3307CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF385157-9D1C-4228-9301-09E83A3307CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

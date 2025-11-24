@@ -1,0 +1,52 @@
+{
+    "Configuration": {
+        "Languages": [
+            {
+                "LanguageCode": "en",
+                "LanguageLetters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ",
+                "Language": "English",
+                "AllowApostrophe": "True"
+            },
+            {
+                "LanguageCode": "en-GB",
+                "LanguageLetters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ",
+                "Language": "English (British)",
+                "AllowApostrophe": "True"
+            },
+            {
+                "LanguageCode": "sk",
+                "LanguageLetters": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZáäčďéěříĺľňóôŕšťúůýžÁÄČĎÉĚŘŮÍĹĽŇÓÔŔŠŤÚÝŽ",
+                "Language": "Slovak"
+            },
+            {
+                "LanguageCode": "cs",
+                "LanguageLetters": "aáeéěiíoóuúůyýbcčdďlmnňfjkprřsštťvghqwxzžAÁEÉĚIÍOÓUÚŮYÝBCČDĎLMNŇFJKPRŘSŠTŤVGHQWXZŽ",
+                "Language": "Czech"
+            },
+            {
+                "LanguageCode": "fr",
+                "LanguageLetters": "esntiarulodcpmévqfgbhàxèjyêMILzACçôîPâùJFSûBVœRDGNETHXkïOwKWYUëQÉZŒüãÎáöóÈíæÅñäśńÿ",
+                "Language": "French",
+                "AllowApostrophe": "True"
+            },
+            {
+                "LanguageCode": "de",
+                "LanguageLetters": "esijanrtolcdugmphbyfvkwqxzäüößáéêàâñESIJANRTOLCDUGMPHBYFVKWQXZÄÜÖÉ",
+                "Language": "German"
+            },
+            {
+                "LanguageCode": "es",
+                "LanguageLetters": "aeroinsctldumpbgfvhzóíjáqéñxyúükwAEROINSCTLDUMPBGFVHZÓÍJÁQÉÑXYÚÜKW",
+                "Language": "Spanish"
+            }
+        ],
+
+
+
+        "CreateBigrams": "True",
+        "MaxBigramCount": "3",
+        "AllowDash": "True",
+        "AllowUpperCase": "True",
+        "MaximumWords": "0"
+    }
+}
